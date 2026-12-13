@@ -1,0 +1,18 @@
+# secrets — never commit
+.env
+.env.*
+*.key
+*.pem
+credentials
+*secret*
+*token*
+
+# python
+__pycache__/
+*.pyc
+.venv/
+
+# os / editor
+.DS_Store
+.idea/
+.vscode/
